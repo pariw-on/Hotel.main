@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>
+        Select Extra Services
+    </h1>
+
+
+    <div class="Breakfast">
+        <input type="checkbox" id="Breakfast" value="50" onclick="UpdateTotal()">BreakFast($50)
+    </div>
+    <div class="Internet">
+        <input type="checkbox" id="Internet" value="20" onclick="UpdateTotal()">Internet($20)
+    </div>
+    <div class="Parking">
+        <input type="checkbox" id="Parking" value="30" onclick=" UpdateTotal()">Parking($30)
+    </div>
+    <div class="Gym">
+        <input type="checkbox" id="Gym" value="40" onclick="UpdateTotal()">Gym Access($40)
+    </div>
+
+    <div id="total">total:$0</div>
+
+    <script>
+        let Breakfast = document.getElementById("Breakfast");
+        let Internet = document.getElementById("Internet");
+        let Parking = document.getElementById("Parking");
+        let Gym = document.getElementById("Gym");
+        let totalbox = document.getElementById("total");
+
+        function UpdateTotal() {
+            let total = 0;
+            if (Breakfast.checked) {
+                total += Number(Breakfast.value);
+
+            }
+            if (Internet.checked) {
+                total += Number(Internet.value);
+
+
+            }
+            if (Gym.checked) {
+                total += Number(Gym.value);
+            }
+            if (Parking.checked) {
+                total += Number(Parking.value);
+            }
+            totalbox.innerHTML = "total: $ " + total;
+        }
+
+
+
+
+    </script>
+
+</body>
+
+</html>
